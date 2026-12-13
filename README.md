@@ -1,6 +1,6 @@
 # Endo Nageeb - static site
 
-Bilingual site for Dr. Mohammed Nageeb Zeyada. Arabic (RTL) is the default; English is a separate set of pages (LTR). No build step, no framework, no external requests: everything is local files.
+Bilingual site for Dr. Mohammed Nageeb Zeyada. English (LTR) is the default at the root; Arabic (RTL) lives under `ar/`. No build step, no framework, no external requests: everything is local files.
 
 ## Preview
 
@@ -14,13 +14,14 @@ Then visit `http://localhost:8000/`.
 
 ## Pages
 
-| Arabic (default) | English |
+| English (default) | Arabic |
 | --- | --- |
-| `index.html` (Home) | `en/index.html` |
-| `about/index.html` | `en/about/index.html` |
-| `cases/index.html` | `en/cases/index.html` |
-| `training/index.html` | `en/training/index.html` |
-| `contact/index.html` | `en/contact/index.html` |
+| `index.html` (Home) | `ar/index.html` |
+| `about/index.html` | `ar/about/index.html` |
+| `cases/index.html` | `ar/cases/index.html` |
+| `cases/<slug>/index.html` | `ar/cases/<slug>/index.html` |
+| `training/index.html` | `ar/training/index.html` |
+| `contact/index.html` | `ar/contact/index.html` |
 
 Each page links to the same page in the other language via the switch in the header.
 
@@ -35,7 +36,7 @@ Each page links to the same page in the other language via the switch in the hea
 - Clinical findings and treatment text are the dentist's own wording from the case slides, kept in the same step order. Nothing was reworded, shortened or added.
 - No case counts, no testimonials, no success rates, no prices.
 - Training is described as in preparation: the Cairo group course is in person with a tentative venue, the one-to-one training is in Benha. No dates are claimed.
-- The contact page carries structure only. There is no phone number, email address or booking link on the site because none has been supplied yet. Replace the "in preparation" box on `contact/index.html` and `en/contact/index.html` when the real details are ready.
+- The contact page carries structure only. There is no phone number, email address or booking link on the site because none has been supplied yet. Replace the "in preparation" box on `contact/index.html` and `ar/contact/index.html` when the real details are ready.
 - No logo strips or co-branding marks from the case slides appear anywhere: each case frame is cropped to the radiograph (or the file photo) and the strip below is left out.
 
 ## Teaching media
@@ -46,5 +47,5 @@ Each page links to the same page in the other language via the switch in the hea
 ## Adding another case
 
 1. Put the new frames in `img/` as `case-0N-1.png`, `case-0N-2.png`, ...
-2. Add an `<article class="case-entry">` block on `cases/index.html` and `en/cases/index.html`: an `<h2>` title, then one `<li>` per step inside `<ol class="case-flow">`, each with the step heading, the caption and the `<img>`.
+2. Add an `<article class="case-entry">` block on `cases/index.html` and `ar/cases/index.html`: an `<h2>` title, then one `<li>` per step inside `<ol class="case-flow">`, each with the step heading, the caption and the `<img>`.
 3. Keep the steps in the order the case was documented. The `case-more` line at the bottom of the page stays last.
