@@ -19,3 +19,26 @@ html,body{width:auto;min-height:100%;background:var(--bg)}body{padding:0;font-fa
 .teach-photo2{margin-top:16px}
 
 .actions{flex-wrap:wrap}.actions>*{min-width:0;white-space:nowrap}
+
+/* Training page: stage gallery + conferences */
+.stage-gallery{list-style:none;margin:16px 0 2px;padding:0;display:grid;gap:10px;grid-auto-flow:column;grid-auto-columns:min(84%,320px);overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none}
+.stage-gallery::-webkit-scrollbar{display:none}
+.stage-gallery>li{scroll-snap-align:center}
+.stage-shot{margin:0}
+.stage-shot img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:6px;background:#151515;filter:saturate(.92)}
+.stage-shot figcaption{margin-top:7px;font-size:11px;line-height:1.45;font-weight:650;color:var(--quiet)}
+body[lang=en] .stage-shot figcaption{font-family:Arial,sans-serif}
+.conferences{margin-top:30px;border-top:1px solid var(--rule);padding-top:18px}
+.conf-list{list-style:none;margin:14px 0 0;padding:0}
+.conf{padding:10px 0}
+.conf+.conf{border-top:1px solid var(--rule)}
+.conf-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.conf-name{font-size:15px;font-weight:700;color:var(--title);line-height:1.4}
+body[lang=en] .conf-name{font-family:Arial,sans-serif;letter-spacing:-.2px}
+.conf-tag{flex:0 0 auto;font-size:10.5px;font-weight:720;color:var(--quiet)}
+.conf-tag-next{color:var(--gold)}
+.conf-detail{margin:4px 0 0;font-size:13px;color:var(--secondary)}
+.conf-label{color:var(--quiet);font-size:11px;font-weight:720;margin-inline-end:6px}
+.conf-work{color:var(--title);font-weight:650}
+.nw{white-space:nowrap}
+@media(min-width:760px){.stage-gallery{grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;overflow:visible;padding-bottom:0}.stage-shot figcaption{font-size:11.5px}.conf{padding:12px 0}}
